@@ -1,0 +1,17 @@
+# Môi trường ảo & cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Biến môi trường chứa secret / API key
+.env
+
+# Thư mục log & file tạm khi test
+data/logs/
+*.log
+
+# File hệ thống Windows
+Thumbs.db
+Desktop.ini
